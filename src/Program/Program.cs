@@ -40,11 +40,11 @@ public class Division
        return (double)a / b;
    }
 }
-public class Addition
+
+public class Division
 {
-   public static int Add(int a, int b)
+   public static double Divide(int a, int b)
    {
-       return a + b;
+       return (double)a / b;
    }
-   
 }
