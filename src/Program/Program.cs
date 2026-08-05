@@ -45,10 +45,18 @@ public class Division
        return (double)a / b;
    }
 }
+<<<<<<< HEAD
+=======
+
+>>>>>>> f13ab245ac18129bcde5f11f13437a85f306fc85
 public class Division
 {
    public static double Divide(int a, int b)
    {
        return (double)a / b;
    }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> f13ab245ac18129bcde5f11f13437a85f306fc85
