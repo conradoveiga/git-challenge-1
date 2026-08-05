@@ -24,3 +24,19 @@ public class Addition
        return a + b;
    }
 }
+
+public class Subtraction
+{
+   public static int Subtract(int a, int b)
+   {
+       return a - b;
+   }
+}
+
+public class Division
+{
+   public static double Divide(int a, int b)
+   {
+       return (double)a / b;
+   }
+}
